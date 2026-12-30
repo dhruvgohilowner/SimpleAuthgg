@@ -1,0 +1,28 @@
+settings:
+  min-password-length: 4
+  max-password-length: 32
+  # Kitne seconds ke andar player ko register/login karna hoga, warna kick ho jayega
+  auth-timeout-seconds: 60
+  # Login ke galat password kitni baar try kar sakta hai, phir kick
+  max-login-attempts: 3
+
+messages:
+  prefix: "&8[&bSimpleAuth&8] &r"
+  need-register: "&eAapka account register nahi hai! Use karo: &a/register <password> <confirmPassword>"
+  need-login: "&eAapko login karna hoga! Use karo: &a/login <password>"
+  register-usage: "&cUse: /register <password> <confirmPassword>"
+  login-usage: "&cUse: /login <password>"
+  already-registered: "&cAap pehle se registered hain. Use karo /login <password>"
+  already-logged-in: "&aAap pehle se logged in hain."
+  not-registered: "&cAap registered nahi hain. Pehle /register <password> <confirmPassword> karo."
+  password-mismatch: "&cDono password match nahi ho rahe! Dobara try karo."
+  password-too-short: "&cPassword kam se kam {min} characters ka hona chahiye."
+  password-too-long: "&cPassword zyada se zyada {max} characters ka ho sakta hai."
+  register-success: "&aRegistration successful! Ab aap khel sakte hain."
+  login-success: "&aLogin successful! Welcome back."
+  login-wrong-password: "&cGalat password! &7({attempts}/{max} attempts)"
+  kicked-no-register: "Aap time ke andar register nahi kar paye."
+  kicked-no-login: "Aap time ke andar login nahi kar paye."
+  kicked-too-many-attempts: "Bahut zyada galat password attempts."
+  not-allowed-yet: "&cPehle register/login karo!"
+  players-only: "&cYe command sirf players use kar sakte hain."

@@ -1,0 +1,18 @@
+name: SimpleAuth
+version: 1.0.0
+main: com.example.simpleauth.SimpleAuth
+api-version: '1.20'
+author: You
+description: Register/Login system jisme console me username aur password dikhta hai registration ke time.
+
+commands:
+  register:
+    description: Account register karo
+    usage: /register <password> <confirmPassword>
+  login:
+    description: Account me login karo
+    usage: /login <password>
+  unregister:
+    description: (Admin) Kisi player ka registration delete karo
+    usage: /unregister <playername>
+    permission: simpleauth.admin
